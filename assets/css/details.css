@@ -48,7 +48,7 @@ details.details-block[open] > summary::before {
 }
 
 details.details-block > summary::after {
-  font-family: 'Font Awesome 6 Free';
+  font-family: 'Font Awesome 7 Free';
   content: '\f105';
   display: inline-block;
   transition: transform 0.2s ease;
@@ -164,7 +164,7 @@ details.details-beauty > summary:hover {
 /* Chevron icon with bounce */
 details.details-beauty > summary::before {
   content: '\f054';
-  font-family: 'Font Awesome 6 Free';
+  font-family: 'Font Awesome 7 Free';
   font-weight: 900;
   color: var(--details-accent-1);
   margin-right: 0.8rem;
@@ -247,7 +247,7 @@ details.details-beauty[open] {
 
 .boxed-disclosure > summary::before {
   content: '\f067';
-  font-family: 'Font Awesome 6 Free';
+  font-family: 'Font Awesome 7 Free';
   font-weight: 900;
   background: color-mix(in srgb, var(--accent) 12%, transparent);
   border-radius: calc(var(--border-radius) - 1px);

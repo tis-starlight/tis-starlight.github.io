@@ -93,7 +93,7 @@ Below is a list of languages, tools & technologies that I'm familiar with. You c
 <hr class="about">
 
 ```
-© 2023 - 2025 Starlight - Some Rights Reserved.
+© 2023 - 2026 Starlight - Some Rights Reserved.
 
 The content on this site is licensed under a Creative Commons Attribution-
 NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).  
