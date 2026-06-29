@@ -121,12 +121,12 @@ details.details-beauty {
   border-image: linear-gradient(to bottom,
     var(--details-accent-1),
     var(--details-accent-2)) 1;
-  background: var(--details-bg);
+  /* background: var(--details-bg); */
   /* box-shadow: 0 2px 8px var(--details-shadow); */
   margin-bottom: 0.8rem; /* margin-bottom: 1.5rem; */
   padding: 0.8rem 1.2rem;
   /* transition: all 0.2s ease-in-out; */
-  color: var(--details-text);
+  /* color: var(--details-text); */
 }
 
 details.details-beauty:hover {
