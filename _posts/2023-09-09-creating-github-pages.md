@@ -1515,6 +1515,7 @@ Press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop the server.
 - For GitHub shields, visit [Shields.io](https://shields.io/){: target="_blank" rel="noopener noreferrer"} .
 - For emojis, check out the [Emoji Cheatsheet](https://github.com/ikatyang/emoji-cheat-sheet){: target="_blank" rel="noopener noreferrer"} .
 - For a Markdown editor, explore [MarkText](https://marktext.me/){: target="_blank" rel="noopener noreferrer"} .
+- To preview Markdown tables and ToDo lists in the browser, try the [Aarrange Markdown Editor](https://aarrange.com/markdown-editor){: target="_blank" rel="noopener noreferrer"} .
 - For an all-in-one (AIO) editor, delve into [VS Code](https://code.visualstudio.com/){: target="_blank" rel="noopener noreferrer"} .
 - For a workflow-based editor, consider [Visual Studio](https://visualstudio.microsoft.com/){: target="_blank" rel="noopener noreferrer"} .
 - To enhance your Markdown experience in Visual Studio Code, install the [Markdown AIO](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one){: target="_blank" rel="noopener noreferrer"} .
